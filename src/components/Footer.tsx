@@ -11,18 +11,27 @@ export default function Footer() {
   ]
 
   const crossLinks = [
-    { href: 'https://calcula-facil-ckd.pages.dev', label: 'CalculaFacil' },
-    { href: 'https://pdf-rapido.pages.dev', label: 'PDFRapido' },
-    { href: 'https://saude-facil.pages.dev', label: 'SaudeFacil' },
-    { href: 'https://qr-facil-4qf.pages.dev', label: 'QRFacil' },
-    { href: 'https://senha-segura.pages.dev', label: 'SenhaSegura' },
-    { href: 'https://converte-facil-cso.pages.dev', label: 'ConverteFacil' },
-    { href: 'https://texto-facil-9h3.pages.dev', label: 'TextoFacil' },
-    { href: 'https://data-facil.pages.dev', label: 'DataFacil' },
-    { href: 'https://valida-facil.pages.dev', label: 'ValidaFacil' },
-    { href: 'https://cores-facil.pages.dev', label: 'CoresFacil' },
-    { href: 'https://desconto-facil.pages.dev', label: 'DescontoFacil' },
-  ]
+  { label: 'CalculaFacil', href: 'https://calcula-facil-ckd.pages.dev' },
+  { label: 'PDFRapido', href: 'https://pdf-rapido.pages.dev' },
+  { label: 'SaudeFacil', href: 'https://saude-facil.pages.dev' },
+  { label: 'QRFacil', href: 'https://qr-facil-4qf.pages.dev' },
+  { label: 'SenhaSegura', href: 'https://senha-segura.pages.dev' },
+  { label: 'ConverteFacil', href: 'https://converte-facil-cso.pages.dev' },
+  { label: 'TextoFacil', href: 'https://texto-facil-9h3.pages.dev' },
+  { label: 'DataFacil', href: 'https://data-facil.pages.dev' },
+  { label: 'ValidaFacil', href: 'https://valida-facil.pages.dev' },
+  { label: 'CoresFacil', href: 'https://cores-facil.pages.dev' },
+  { label: 'JogosFacil', href: 'https://jogos-facil.pages.dev' },
+  { label: 'DescontoFacil', href: 'https://desconto-facil.pages.dev' },
+  { label: 'TimerFacil', href: 'https://timer-facil.pages.dev' },
+  { label: 'AudioFacil', href: 'https://audio-facil.pages.dev' },
+  { label: 'CurriculoFacil', href: 'https://curriculo-facil-36r.pages.dev' },
+  { label: 'SorteioFacil', href: 'https://sorteio-facil.pages.dev' },
+  { label: 'GeradorFacil', href: 'https://gerador-facil.pages.dev' },
+  { label: 'NotaFacil', href: 'https://nota-facil-6q5.pages.dev' },
+  { label: 'ImagemFacil', href: 'https://imagem-facil.pages.dev' },
+  { label: 'LegendaFacil', href: 'https://legenda-facil-kp2vwf7lg-inaels-projects-f2dcb9b7.vercel.app' },
+]
 
   return (
     <footer className="bg-gray-900 text-gray-400 mt-12">
