@@ -34,6 +34,22 @@ export default function ArtigoCep() {
           <p>Algumas entidades tem CEPs proprios chamados CEPs especiais ou CEPs de grande usuario. Empresas que recebem mais de 500 correspondencias por dia, orgaos publicos e caixas postais tem CEPs unicos que nao aparecem na busca convencional por endereco. E o caso de grandes bancos, tribunais e universidades.</p>
         </div>
         <MultiAd position="bottom" className="mt-8" />
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://valida-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              ValidaFacil <span className="text-gray-400">- Validador de CEP e documentos</span>
+            </a>
+            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
+            </a>
+            <a href="https://converte-facil-cso.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              ConverteFacil <span className="text-gray-400">- Conversor de unidades</span>
+            </a>
+          </div>
+        </div>
       </article>
     </>
   )
