@@ -3,4 +3,4 @@ Allow: /
 Disallow: /_next/
 Disallow: /api/
 
-Sitemap: https://mapafacil.com.br/sitemap.xml
+Sitemap: https://mapa.itbooster.com.br/sitemap.xml

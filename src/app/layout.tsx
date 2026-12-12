@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'MapaFacil - Buscar CEP e Endereco Online Gratis',
     description: 'Ferramentas gratuitas de localizacao: CEP, endereco, distancia, coordenadas e frete.',
-    url: 'https://mapafacil.com.br',
+    url: 'https://mapa.itbooster.com.br',
     siteName: 'MapaFacil',
     locale: 'pt_BR',
     type: 'website',
@@ -21,9 +21,10 @@ export const metadata: Metadata = {
     title: 'MapaFacil - Buscar CEP e Endereco Gratis',
     description: 'Ferramentas de localizacao online sem cadastro.',
   },
+  metadataBase: new URL("https://mapa.itbooster.com.br"),
   alternates: {
-    canonical: 'https://mapafacil.com.br',
-    languages: { 'pt-BR': 'https://mapafacil.com.br' },
+    canonical: 'https://mapa.itbooster.com.br',
+    languages: { 'pt-BR': 'https://mapa.itbooster.com.br' },
   },
   robots: { index: true, follow: true },
 }
@@ -33,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'MapaFacil',
-    url: 'https://mapafacil.com.br',
+    url: 'https://mapa.itbooster.com.br',
     description: 'Ferramentas online gratuitas de CEP, endereco e localizacao.',
   }
 

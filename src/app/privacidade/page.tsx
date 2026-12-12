@@ -15,7 +15,7 @@ export default function PrivacidadePage() {
         <h2>3. Seus direitos (LGPD)</h2>
         <p>Conforme a Lei 13.709/2018, voce tem direito a acesso, correcao, exclusao e portabilidade dos seus dados. Como nao armazenamos dados pessoais, esses direitos se aplicam aos cookies de terceiros.</p>
         <h2>4. Contato</h2>
-        <p>Duvidas: contato@mapafacil.com.br</p>
+        <p>Duvidas: contato@mapa.itbooster.com.br</p>
       </div>
     </div>
   )

@@ -19,7 +19,7 @@ export default function TermosPage() {
         <h2>5. Propriedade intelectual</h2>
         <p>O conteudo do MapaFacil e protegido por direitos autorais. E permitido compartilhar links.</p>
         <h2>6. Contato</h2>
-        <p>Duvidas: contato@mapafacil.com.br</p>
+        <p>Duvidas: contato@mapa.itbooster.com.br</p>
       </div>
     </div>
   )
