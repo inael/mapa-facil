@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     languages: { 'pt-BR': 'https://mapa.itbooster.com.br' },
   },
   robots: { index: true, follow: true },
+  icons: { icon: '/favicon.svg' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
